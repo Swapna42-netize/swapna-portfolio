@@ -19,7 +19,7 @@ b:["MCA project connecting providers of reusable items with people who need them
 l:[["View project","https://swapna42-netize.github.io/sweety/"]]},
 {t:"E-commerce sales & customer analytics",tags:["Python","Pandas","SQL","MySQL","Power BI"],img:["ecom"],
 b:["Analysed about 55,000 transaction records with Python and SQL to find sales trends and customer behaviour.","Built an interactive Power BI dashboard for revenue, categories, regions and top products."],l:[]}];
-const IM={lms:"images/lms-login.jpg",lms1:"images/lms-dashboard.jpg",rosbotz:"images/rosbotz-home.jpg",rosbotz1:"images/rosbotz-footer.jpg",raak:"images/raak-sapphire.jpg",waste:"images/wastewise.jpg",ecom:"images/ecommerce-analytics.jpg"};
+const IM={lms:"./lms-login.jpg",lms1:"./lms-dashboard.jpg",rosbotz:"./rosbotz-home.jpg",rosbotz1:"./rosbotz-footer.jpg",raak:"./raak-sapphire.jpg",waste:"./wastewise.jpg",ecom:"./ecommerce-analytics.jpg"};
 const el=(h)=>{const d=document.createElement("div");d.innerHTML=h;return d.firstElementChild};
 document.getElementById("skillgrid").append(...SK.map(([n,a,l])=>el(`<div class="card"><h3>${n}</h3><div class="chips">${a.map(x=>`<span class="chip${l?" l":""}">${x}</span>`).join("")}</div></div>`)));
 const pl=document.getElementById("projlist");
