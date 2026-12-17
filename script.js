@@ -36,5 +36,5 @@ const ids=["home","about","skills","experience","projects","education","contact"
 try{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nv.querySelectorAll("a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
 ids.forEach(i=>io.observe(document.getElementById(i)))}catch(e){}
 const dl=(ev)=>{ev.preventDefault();nv.classList.remove("open");bg.textContent="☰";
-const a=document.createElement("a");a.href="assets/Swapna_V_Resume.pdf";a.download="Swapna_V_Resume.pdf";document.body.appendChild(a);a.click();a.remove()};
+const a=document.createElement("a");a.href="./Swapna_V_Resume.pdf";a.download="Swapna_V_Resume.pdf";document.body.appendChild(a);a.click();a.remove()};
 document.getElementById("cv").onclick=dl;document.getElementById("cv2").onclick=dl;
